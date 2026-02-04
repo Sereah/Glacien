@@ -1,0 +1,40 @@
+android_app {
+    name: "Glacien",
+
+    // 源码路径：指向 AS 默认的 main/java
+    srcs: ["app/src/main/java/**/*.java"],
+
+    // 资源路径
+    resource_dirs: ["app/src/main/res"],
+
+    // 清单文件路径
+    manifest: "app/src/main/AndroidManifest.xml",
+
+    privileged: true,
+    platform_apis: true, // 使用系统 API
+    system_ext_specific: true,
+    // sdk_version: "current",
+    certificate: "platform", // 系统签名
+    // proprietary: true, // 安装到 /vendor 分区
+
+    static_libs: [
+        "androidx.core_core",
+        "androidx.appcompat_appcompat",
+        "androidx.activity_activity",
+        "androidx.fragment_fragment",
+        "androidx-constraintlayout_constraintlayout",
+        "androidx.recyclerview_recyclerview",
+        "androidx.cardview_cardview",
+        "com.google.android.material_material",
+        "androidx.lifecycle_lifecycle-viewmodel",
+        "androidx.lifecycle_lifecycle-runtime",
+        "androidx.lifecycle_lifecycle-livedata",
+        "lunacattus-espresso",
+        "lunacattus-junit-ext",
+        "lunacattus-junit",
+    ],
+
+    optimize: {
+        enabled: false,
+    },
+}
