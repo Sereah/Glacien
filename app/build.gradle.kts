@@ -54,11 +54,10 @@ dependencies {
     implementation(libs.recyclerview)
     implementation(libs.cardview)
     implementation(libs.material)
-    implementation(libs.lifecycle.viewmodel)
-    implementation(libs.lifecycle.runtime)
-    implementation(libs.lifecycle.livedata)
     implementation(libs.dagger)
     annotationProcessor(libs.dagger.compiler)
+    implementation(libs.navigation.ui)
+    implementation(libs.navigation.fragment)
 
     testImplementation(libs.junit)
     androidTestImplementation(libs.ext.junit)

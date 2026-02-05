@@ -4,6 +4,8 @@ import android.util.Log;
 
 import androidx.lifecycle.ViewModel;
 
+import com.lunacattus.glacien.util.Logger;
+
 import javax.inject.Inject;
 
 public class MainViewModel extends ViewModel {
@@ -14,16 +16,16 @@ public class MainViewModel extends ViewModel {
     @Inject
     public MainViewModel(MyRepository repository) {
         mRepository = repository;
-        Log.d(TAG, "init, param: " + mRepository);
+        Logger.d(TAG, "init, param: " + mRepository);
     }
 
     public void onClick() {
-        Log.d(TAG, "onClick, " + mRepository);
+        Logger.d(TAG, "onClick, " + mRepository);
     }
 
     @Override
     protected void onCleared() {
         super.onCleared();
-        Log.d(TAG, "onCleared");
+        Logger.d(TAG, "onCleared");
     }
 }
