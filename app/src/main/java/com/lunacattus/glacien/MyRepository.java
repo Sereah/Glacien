@@ -2,12 +2,17 @@ package com.lunacattus.glacien;
 
 import android.content.Context;
 
-import androidx.annotation.NonNull;
+import com.lunacattus.glacien.di.annotation.ApplicationContext;
 
+import javax.inject.Inject;
+import javax.inject.Singleton;
+
+@Singleton
 public class MyRepository {
     private final Context mContext;
 
-    public MyRepository(@NonNull Context context) {
-        mContext = context.getApplicationContext();
+    @Inject
+    public MyRepository(@ApplicationContext Context context) {
+        mContext = context;
     }
 }

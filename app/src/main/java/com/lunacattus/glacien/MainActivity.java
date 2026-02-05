@@ -10,14 +10,21 @@ import androidx.core.view.WindowCompat;
 import androidx.fragment.app.FragmentActivity;
 import androidx.lifecycle.ViewModelProvider;
 
+import com.lunacattus.glacien.di.Injector;
+
+import javax.inject.Inject;
+
 public class MainActivity extends FragmentActivity {
 
+    @Inject
+    ViewModelProvider.Factory factory;
     private MainViewModel mViewModel;
 
     @Override
     protected void onCreate(Bundle savedInstanceState) {
         super.onCreate(savedInstanceState);
         setContentView(R.layout.activity_main);
+        Injector.get(this).inject(this);
         applyEdgeToEdge();
         initViewModel();
         setupView();
@@ -32,8 +39,7 @@ public class MainActivity extends FragmentActivity {
         window.setNavigationBarColor(color);
     }
 
-    private void initViewModel()  {
-        MainViewModelFactory factory = Injector.provideViewModelFactory(this);
+    private void initViewModel() {
         mViewModel = new ViewModelProvider(this, factory).get(MainViewModel.class);
     }
 

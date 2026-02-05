@@ -57,6 +57,8 @@ dependencies {
     implementation(libs.lifecycle.viewmodel)
     implementation(libs.lifecycle.runtime)
     implementation(libs.lifecycle.livedata)
+    implementation(libs.dagger)
+    annotationProcessor(libs.dagger.compiler)
 
     testImplementation(libs.junit)
     androidTestImplementation(libs.ext.junit)

@@ -29,10 +29,14 @@ android_app {
         "androidx.lifecycle_lifecycle-viewmodel",
         "androidx.lifecycle_lifecycle-runtime",
         "androidx.lifecycle_lifecycle-livedata",
+        "dagger2",
+        "jsr330",
         "lunacattus-espresso",
         "lunacattus-junit-ext",
         "lunacattus-junit",
     ],
+
+    plugins: ["dagger2-compiler"],
 
     optimize: {
         enabled: false,

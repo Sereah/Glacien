@@ -4,18 +4,21 @@ import android.util.Log;
 
 import androidx.lifecycle.ViewModel;
 
+import javax.inject.Inject;
+
 public class MainViewModel extends ViewModel {
 
     private static final String TAG = "MainViewModel";
-    private final MyRepository mSomeParam;
+    private final MyRepository mRepository;
 
-    public MainViewModel(MyRepository someParam) {
-        mSomeParam = someParam;
-        Log.d(TAG, "init, param: " + mSomeParam);
+    @Inject
+    public MainViewModel(MyRepository repository) {
+        mRepository = repository;
+        Log.d(TAG, "init, param: " + mRepository);
     }
 
     public void onClick() {
-        Log.d(TAG, "onClick, " + mSomeParam);
+        Log.d(TAG, "onClick, " + mRepository);
     }
 
     @Override
