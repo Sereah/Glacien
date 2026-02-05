@@ -2,7 +2,10 @@ android_app {
     name: "Glacien",
 
     // 源码路径：指向 AS 默认的 main/java
-    srcs: ["app/src/main/java/**/*.java"],
+    srcs: [
+        "app/src/main/java/**/*.java",
+        "app/src/main/java/**/*.kt",
+    ],
 
     // 资源路径
     resource_dirs: ["app/src/main/res"],
@@ -33,9 +36,12 @@ android_app {
         "androidx.navigation_navigation-fragment",
         "dagger2",
         "jsr330",
-        "lunacattus-espresso",
-        "lunacattus-junit-ext",
-        "lunacattus-junit",
+        "kotlin-stdlib",
+        "kotlinx-coroutines-android",
+        "kotlinx-coroutines-core",
+        //"lunacattus-espresso",
+        //"lunacattus-junit-ext",
+        //"lunacattus-junit",
     ],
 
     plugins: ["dagger2-compiler"],

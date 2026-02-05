@@ -1,4 +1,4 @@
-package com.lunacattus.glacien;
+package com.lunacattus.glacien.domain;
 
 import android.content.Context;
 

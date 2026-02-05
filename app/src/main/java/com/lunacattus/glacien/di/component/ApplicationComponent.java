@@ -2,9 +2,10 @@ package com.lunacattus.glacien.di.component;
 
 import android.content.Context;
 
-import com.lunacattus.glacien.MainActivity;
 import com.lunacattus.glacien.di.annotation.ApplicationContext;
 import com.lunacattus.glacien.di.module.ViewModelModule;
+import com.lunacattus.glacien.ui.main.InfoDialogFragment;
+import com.lunacattus.glacien.ui.main.MainFragment;
 
 import javax.inject.Singleton;
 
@@ -24,5 +25,6 @@ public interface ApplicationComponent {
         ApplicationComponent build();
     }
 
-    void inject(MainActivity activity);
+    void inject(MainFragment fragment);
+    void inject(InfoDialogFragment fragment);
 }

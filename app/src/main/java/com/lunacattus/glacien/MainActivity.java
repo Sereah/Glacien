@@ -2,7 +2,6 @@ package com.lunacattus.glacien;
 
 import android.graphics.Color;
 import android.os.Bundle;
-import android.view.View;
 import android.view.Window;
 import android.view.WindowManager;
 
@@ -16,18 +15,11 @@ import javax.inject.Inject;
 
 public class MainActivity extends FragmentActivity {
 
-    @Inject
-    ViewModelProvider.Factory factory;
-    private MainViewModel mViewModel;
-
     @Override
     protected void onCreate(Bundle savedInstanceState) {
         super.onCreate(savedInstanceState);
         setContentView(R.layout.activity_main);
-        Injector.get(this).inject(this);
         applyEdgeToEdge();
-        initViewModel();
-        setupView();
     }
 
     private void applyEdgeToEdge() {
@@ -37,19 +29,6 @@ public class MainActivity extends FragmentActivity {
         window.addFlags(WindowManager.LayoutParams.FLAG_DRAWS_SYSTEM_BAR_BACKGROUNDS);
         window.setStatusBarColor(color);
         window.setNavigationBarColor(color);
-    }
-
-    private void initViewModel() {
-        mViewModel = new ViewModelProvider(this, factory).get(MainViewModel.class);
-    }
-
-    private void setupView() {
-        findViewById(R.id.text_welcome).setOnClickListener(new View.OnClickListener() {
-            @Override
-            public void onClick(View view) {
-                mViewModel.onClick();
-            }
-        });
     }
 
 }

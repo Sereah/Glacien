@@ -1,5 +1,6 @@
 plugins {
     alias(libs.plugins.android.application)
+    alias(libs.plugins.kotlin.android)
 }
 
 android {
@@ -58,6 +59,9 @@ dependencies {
     annotationProcessor(libs.dagger.compiler)
     implementation(libs.navigation.ui)
     implementation(libs.navigation.fragment)
+    implementation(libs.kotlin.stdlib)
+    implementation(libs.kotlinx.coroutines.core)
+    implementation(libs.kotlinx.coroutines.android)
 
     testImplementation(libs.junit)
     androidTestImplementation(libs.ext.junit)

@@ -3,7 +3,7 @@ package com.lunacattus.glacien.di.module;
 import androidx.lifecycle.ViewModel;
 import androidx.lifecycle.ViewModelProvider;
 
-import com.lunacattus.glacien.MainViewModel;
+import com.lunacattus.glacien.ui.main.MainViewModel;
 import com.lunacattus.glacien.di.DaggerViewModelFactory;
 import com.lunacattus.glacien.di.annotation.ViewModelKey;
 
